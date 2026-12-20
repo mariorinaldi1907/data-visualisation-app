@@ -47,4 +47,4 @@ The CSV files in `data/` are public datasets supplied with the course (ONS Annua
 
 ## Background
 
-Built for the Introduction to Programming II module of my BSc Computer Science (University of London). The gallery framework and starter versions of some charts came from the course template. I completed those and built the rest of the visualisations and the reusable chart components.
+Built for the Introduction to Programming II module of my BSc Computer Science. The gallery framework and starter versions of some charts came from the course template. I completed those and built the rest of the visualisations and the reusable chart components.
